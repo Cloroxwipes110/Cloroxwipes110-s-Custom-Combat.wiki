@@ -1,6 +1,10 @@
-## Home
+# Home
 
-Welcome to the Cloroxwipes110's Custom Combat Wiki! Here you will find useful information on installation, item functionality, and more. There are many versatile utilities in this datapack, and some need explanation.
+Welcome to the Cloroxwipes110's Custom Combat Wiki! Here you will find useful information on [installation](https://github.com/Cloroxwipes110/Cloroxwipes110-s-Custom-Combat/wiki/Installation), item functionality, and more. There are many versatile utilities in this datapack, and some need explanation.
+
+## Warning
+
+This data/resource pack will **NOT** work with Bedrock Edition. This is a solely Java Edition data/resource pack.
 
 ## Navigation
 
